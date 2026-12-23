@@ -1,0 +1,57 @@
+<view class="page question-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+    <view class="score-pill">
+      <text>{{score}} 分</text>
+      <text>Lv.{{level}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{q}}" class="question-card card">
+    <view class="question-head">
+      <view>
+        <text class="question-category">{{q.category}}</text>
+        <text class="question-index">第 {{i + 1}} / {{list.length}} 题</text>
+      </view>
+      <text class="type-badge">{{q.isMultiple ? '多选' : '单选'}}</text>
+    </view>
+
+    <text class="question-text">{{q.stem}}</text>
+    <text class="question-tip">{{q.isMultiple ? '本题可选择多个答案，提交后统一判分。' : '选择一个最符合题意的答案。'}}</text>
+
+    <view class="options">
+      <block wx:for="{{optionList}}" wx:key="letter">
+        <view
+          class="option {{item.selected ? 'selected' : ''}} {{item.right ? 'right' : ''}} {{item.wrong ? 'wrong' : ''}}"
+          data-letter="{{item.letter}}"
+          bindtap="choose"
+        >
+          <text class="option-letter">{{item.letter}}</text>
+          <text class="option-text">{{item.text}}</text>
+        </view>
+      </block>
+    </view>
+
+    <view wx:if="{{submitted}}" class="feedback {{correct ? 'correct' : 'incorrect'}}">
+      <text class="feedback-title">{{correct ? '回答正确' : '回答错误'}}</text>
+      <text class="feedback-desc">正确答案：{{answerText}}</text>
+    </view>
+
+    <view wx:if="{{showAnalysis}}" class="analysis">
+      <text class="analysis-title">解析</text>
+      <text class="analysis-text">{{q.analysis || '该题暂无详细解析，答辩展示时可结合题干说明法律依据。'}}</text>
+    </view>
+  </view>
+
+  <view wx:else class="card empty-state">
+    <text class="empty-icon">§</text>
+    <text>{{emptyText}}</text>
+  </view>
+
+  <view wx:if="{{q}}" class="question-actions">
+    <button class="ghost-btn" bindtap="favQuestion">{{isFav ? '已收藏' : '收藏'}}</button>
+    <button class="ghost-btn" bindtap="prev">上一题</button>
+    <button wx:if="{{!submitted}}" class="primary-btn" bindtap="submit">提交</button>
+    <button wx:else class="primary-btn" bindtap="next">{{i + 1 >= list.length ? '查看结果' : '下一题'}}</button>
+  </view>
+</view>

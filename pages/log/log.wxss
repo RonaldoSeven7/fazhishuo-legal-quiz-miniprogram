@@ -1,0 +1,57 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.log-hero {
+  min-height: 230rpx;
+}
+
+.log-card {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  margin-bottom: 16rpx;
+  padding: 24rpx;
+}
+
+.log-icon {
+  flex: 0 0 64rpx;
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 18rpx;
+  color: #f6dda2;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+  font-size: 26rpx;
+  font-weight: 800;
+  line-height: 64rpx;
+  text-align: center;
+}
+
+.log-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.log-text {
+  display: block;
+  color: #172033;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+
+.log-time {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 23rpx;
+}
+

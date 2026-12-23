@@ -1,0 +1,49 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.setting-hero {
+  min-height: 230rpx;
+}
+
+.setting-card {
+  padding: 8rpx 24rpx;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 28rpx 0;
+  border-bottom: 1rpx solid #eef1ef;
+}
+
+.setting-item:last-child {
+  border-bottom: 0;
+}
+
+.setting-title {
+  display: block;
+  color: #172033;
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.setting-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.45;
+}
+

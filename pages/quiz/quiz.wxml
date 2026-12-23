@@ -1,0 +1,44 @@
+<view class="page quiz-page safe-bottom">
+  <view class="hero quiz-hero">
+    <text class="eyebrow">题库练习</text>
+    <text class="hero-title">用题目检验理解</text>
+    <text class="hero-subtitle">单选、多选、错题回顾都已统一记录到本地学习档案。</text>
+  </view>
+
+  <view class="practice-panel card">
+    <view class="practice-stat">
+      <text class="stat-value">{{answerCount}}</text>
+      <text class="stat-label">已答题</text>
+    </view>
+    <view class="practice-stat">
+      <text class="stat-value">{{accuracy}}%</text>
+      <text class="stat-label">正确率</text>
+    </view>
+    <view class="practice-stat">
+      <text class="stat-value">{{score}}</text>
+      <text class="stat-label">积分</text>
+    </view>
+  </view>
+
+  <view class="quick-actions">
+    <button class="primary-btn" bindtap="startRandom">随机练习</button>
+    <button class="ghost-btn" bindtap="goWrong">错题回顾</button>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">按主题练习</text>
+      <text class="section-more">章节题库</text>
+    </view>
+    <block wx:for="{{categories}}" wx:key="name">
+      <view class="category-card card" bindtap="goCategory" data-category="{{item.name}}">
+        <view class="category-icon">{{item.icon}}</view>
+        <view class="category-body">
+          <text class="category-title">{{item.name}}</text>
+          <text class="category-desc">{{item.desc}}</text>
+        </view>
+        <view class="category-count">{{item.count}}题</view>
+      </view>
+    </block>
+  </view>
+</view>

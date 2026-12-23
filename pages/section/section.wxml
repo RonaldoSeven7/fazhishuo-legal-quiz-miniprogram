@@ -1,0 +1,28 @@
+<view class="page section-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+    <view class="score-pill">
+      <text>{{score}} 分</text>
+      <text>Lv.{{level}}</text>
+    </view>
+  </view>
+
+  <view class="hero section-hero">
+    <text class="eyebrow">章节练习</text>
+    <text class="hero-title">选择一个法律主题</text>
+    <text class="hero-subtitle">每个主题包含案例理解、风险识别和自我保护知识点。</text>
+  </view>
+
+  <view class="section">
+    <block wx:for="{{categories}}" wx:key="name">
+      <view class="chapter-card card" bindtap="goToChapter" data-category="{{item.name}}">
+        <view class="chapter-icon">{{item.icon}}</view>
+        <view class="chapter-body">
+          <text class="chapter-title">{{item.name}}</text>
+          <text class="chapter-desc">{{item.desc}}</text>
+        </view>
+        <text class="chapter-arrow">进入</text>
+      </view>
+    </block>
+  </view>
+</view>

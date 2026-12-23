@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/learn/learn",
+    "pages/collect/collect",
+    "pages/level/level",
+    "pages/log/log",
+    "pages/login/login",
+    "pages/me/me",
+    "pages/points/points",
+    "pages/question/question",
+    "pages/quiz/quiz",
+    "pages/rank/rank",
+    "pages/report/report",
+    "pages/result/result",
+    "pages/section/section",
+    "pages/setting/setting",
+    "pages/video/video"
+      ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundTextStyle": "light",
+    "backgroundColor": "#F6F2E8"
+  },
+  "tabBar": {
+    "color": "#64748B",
+    "selectedColor": "#174B4A",
+    "backgroundColor": "#F8F6EF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/learn/learn",
+        "text": "学习"
+      },
+      {
+        "pagePath": "pages/quiz/quiz",
+        "text": "题库"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "个人中心"
+      }
+    ]
+  },
+  "usingComponents": {
+    "topbar": "/components/topbar/topbar"
+  }
+}

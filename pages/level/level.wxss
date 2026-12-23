@@ -1,0 +1,57 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.level-hero {
+  min-height: 230rpx;
+}
+
+.level-card {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  margin-bottom: 18rpx;
+  padding: 26rpx;
+}
+
+.level-badge {
+  flex: 0 0 88rpx;
+  height: 88rpx;
+  border-radius: 24rpx;
+  color: #f6dda2;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+  font-size: 28rpx;
+  font-weight: 800;
+  line-height: 88rpx;
+  text-align: center;
+}
+
+.level-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.level-title {
+  display: block;
+  color: #172033;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.level-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 25rpx;
+  line-height: 1.5;
+}
+

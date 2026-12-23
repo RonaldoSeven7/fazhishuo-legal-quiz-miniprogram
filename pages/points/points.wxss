@@ -1,0 +1,71 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.points-hero {
+  min-height: 230rpx;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  gap: 20rpx;
+  padding: 24rpx;
+}
+
+.dot {
+  flex: 0 0 24rpx;
+  width: 24rpx;
+  height: 24rpx;
+  margin-top: 8rpx;
+  border: 6rpx solid #fff3d6;
+  border-radius: 50%;
+  background: #c49a45;
+}
+
+.detail-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+}
+
+.detail-type {
+  color: #172033;
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.detail-value {
+  color: #166534;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+
+.detail-time {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 23rpx;
+}
+

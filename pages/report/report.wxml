@@ -1,0 +1,86 @@
+<view class="page report-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero report-hero">
+    <text class="eyebrow">学习报告</text>
+    <text class="hero-title">本地学习档案</text>
+    <text class="hero-subtitle">统计来自本机答题、收藏、积分和课程学习记录。</text>
+  </view>
+
+  <view wx:if="{{loading}}" class="card loading-card">
+    <text>正在生成学习报告...</text>
+  </view>
+
+  <view class="stats-grid">
+    <view class="stat-card card">
+      <text class="stat-value">{{days}}</text>
+      <text class="stat-label">学习天数</text>
+    </view>
+    <view class="stat-card card">
+      <text class="stat-value">{{answerCount}}</text>
+      <text class="stat-label">答题数量</text>
+    </view>
+    <view class="stat-card card">
+      <text class="stat-value">{{accuracy}}%</text>
+      <text class="stat-label">正确率</text>
+    </view>
+    <view class="stat-card card">
+      <text class="stat-value">{{videoCount}}</text>
+      <text class="stat-label">完成课程</text>
+    </view>
+    <view class="stat-card card">
+      <text class="stat-value">{{favCount}}</text>
+      <text class="stat-label">收藏内容</text>
+    </view>
+    <view class="stat-card card">
+      <text class="stat-value">Lv.{{level}}</text>
+      <text class="stat-label">{{score}} 积分</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">最近 7 天趋势</text>
+      <text class="section-more">纯本地统计</text>
+    </view>
+    <view class="trend-card card">
+      <block wx:for="{{trendBars}}" wx:key="date">
+        <view class="trend-row">
+          <text class="trend-date">{{item.date}}</text>
+          <view class="trend-track">
+            <view class="trend-fill" style="width: {{item.scorePercent}}%;"></view>
+          </view>
+          <text class="trend-score">{{item.score}}</text>
+        </view>
+      </block>
+      <view wx:if="{{!trendBars.length || chartUnavailable}}" class="chart-fallback">
+        <text>图表暂不可用，已使用本地统计卡片展示。</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">分类掌握情况</text>
+      <text class="section-more">{{categoryMastery.length}} 项</text>
+    </view>
+    <block wx:for="{{categoryMastery}}" wx:key="category">
+      <view class="mastery-card card">
+        <view class="mastery-row">
+          <text class="mastery-title">{{item.category}}</text>
+          <text class="mastery-rate">{{item.rate}}%</text>
+        </view>
+        <view class="mastery-bar">
+          <view class="mastery-fill" style="width: {{item.rate}}%;"></view>
+        </view>
+        <text class="mastery-desc">答对 {{item.correct}} / {{item.total}} 题</text>
+      </view>
+    </block>
+    <view wx:if="{{!categoryMastery.length}}" class="card empty-state">
+      <text class="empty-icon">§</text>
+      <text>完成题目后会生成分类掌握情况</text>
+    </view>
+  </view>
+</view>

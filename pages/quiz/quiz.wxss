@@ -1,0 +1,92 @@
+.quiz-page {
+  padding-bottom: 120rpx;
+}
+
+.quiz-hero {
+  min-height: 240rpx;
+}
+
+.practice-panel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10rpx;
+  margin-top: 24rpx;
+  padding: 26rpx;
+}
+
+.practice-stat {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  color: #172033;
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.stat-label {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 23rpx;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-top: 22rpx;
+}
+
+.category-card {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  margin-bottom: 18rpx;
+  padding: 24rpx;
+}
+
+.category-icon {
+  flex: 0 0 74rpx;
+  width: 74rpx;
+  height: 74rpx;
+  border-radius: 22rpx;
+  color: #f6dda2;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+  font-size: 30rpx;
+  font-weight: 800;
+  line-height: 74rpx;
+  text-align: center;
+}
+
+.category-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.category-title {
+  display: block;
+  color: #172033;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.category-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 24rpx;
+  line-height: 1.45;
+}
+
+.category-count {
+  flex: 0 0 auto;
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+  color: #7c642d;
+  background: #fff3d6;
+  font-size: 22rpx;
+  font-weight: 750;
+}
+

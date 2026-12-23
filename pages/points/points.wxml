@@ -1,0 +1,38 @@
+<view class="page points-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero points-hero">
+    <text class="eyebrow">积分明细</text>
+    <text class="hero-title">{{total}} 分</text>
+    <text class="hero-subtitle">当前等级 Lv.{{level}}，积分来自签到、答题、收藏和课程学习。</text>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">积分记录</text>
+      <text class="section-more">{{details.length}} 条</text>
+    </view>
+
+    <view class="timeline">
+      <block wx:for="{{details}}" wx:key="id">
+        <view class="timeline-item card">
+          <view class="dot"></view>
+          <view class="detail-body">
+            <view class="detail-row">
+              <text class="detail-type">{{item.type}}</text>
+              <text class="detail-value">+{{item.value}}</text>
+            </view>
+            <text class="detail-time">{{item.timeText}}</text>
+          </view>
+        </view>
+      </block>
+    </view>
+
+    <view wx:if="{{!details.length}}" class="card empty-state">
+      <text class="empty-icon">§</text>
+      <text>暂无积分记录，先去签到或答题。</text>
+    </view>
+  </view>
+</view>

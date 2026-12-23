@@ -1,0 +1,8 @@
+<view class="ec-canvas" style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;">
+  <canvas 
+    canvas-id="{{canvasId}}" 
+    class="ec-canvas" 
+    style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;" 
+    binderror="error"
+  ></canvas>
+</view>

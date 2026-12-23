@@ -1,0 +1,92 @@
+<view class="page video-page safe-bottom" wx:if="{{course}}">
+  <view class="video-top">
+    <button class="back-btn" bindtap="goBack">返回</button>
+    <view class="score-pill">
+      <text>{{score}} 分</text>
+      <text>Lv.{{level}}</text>
+    </view>
+  </view>
+
+  <view class="player-card card">
+    <video
+      wx:if="{{runtime.canPlay && hasStarted}}"
+      class="player"
+      src="{{playableUrl}}"
+      poster="{{safePoster}}"
+      controls="true"
+      autoplay="true"
+      binderror="videoErrorCallback"
+      bindplay="videoPlay"
+      bindloadedmetadata="videoLoadedMetadata"
+      bindwaiting="videoWaiting"
+      bindended="videoEnded"
+    ></video>
+
+    <view wx:else class="video-placeholder">
+      <image wx:if="{{course.cover}}" src="{{course.cover}}" mode="aspectFill"></image>
+      <view wx:else class="cover-fallback {{course.tone}}">
+        <text>{{course.category}}</text>
+      </view>
+      <view class="placeholder-mask">
+        <text class="placeholder-title">{{runtime.canPlay ? '准备播放课程视频' : '视频资源暂未就绪'}}</text>
+        <text class="placeholder-desc">{{runtime.message}}</text>
+        <text class="playable-url">{{playableUrl}}</text>
+        <view class="placeholder-actions">
+          <button class="primary-btn small-btn" bindtap="startPlayback">开始播放</button>
+          <button class="ghost-btn small-btn" bindtap="chooseLocalVideo">选择本地视频播放</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{loading}}" class="loading-card card">
+    <text>视频缓冲中，请稍候...</text>
+  </view>
+
+  <view wx:if="{{errorVisible}}" class="danger-card error-card">
+    <text class="error-title">视频暂时无法播放</text>
+    <block wx:for="{{errorReasons}}" wx:key="index">
+      <text class="error-reason">- {{item}}</text>
+    </block>
+    <view class="error-actions">
+      <button class="ghost-btn error-action" bindtap="reloadVideo">重新加载</button>
+      <button class="ghost-btn error-action" bindtap="chooseLocalVideo">选择本地视频播放</button>
+      <button class="primary-btn error-action" bindtap="backLearn">返回学习页</button>
+    </view>
+  </view>
+
+  <view class="course-detail card">
+    <view class="detail-head">
+      <view>
+        <text class="course-category">{{course.category}}</text>
+        <text class="course-title">{{course.title}}</text>
+      </view>
+      <text class="course-status">{{statusLabel}}</text>
+    </view>
+    <text class="course-desc">{{course.desc}}</text>
+
+    <view class="meta-row">
+      <text>{{course.difficulty}}</text>
+      <text>{{course.duration}}</text>
+      <text>{{course.learners}} 人学习</text>
+    </view>
+
+    <view class="points-block">
+      <text class="block-title">知识点</text>
+      <block wx:for="{{course.points}}" wx:key="index">
+        <text class="point-tag">{{item}}</text>
+      </block>
+    </view>
+
+    <view class="advice-block">
+      <text class="block-title">学习建议</text>
+      <text class="advice-text">{{course.advice}}</text>
+    </view>
+  </view>
+
+  <view class="bottom-actions">
+    <button class="ghost-btn" bindtap="favoriteVideo">{{isFav ? '已收藏' : '收藏'}}</button>
+    <button class="ghost-btn" bindtap="likeVideo">点赞 {{likes}}</button>
+    <button class="primary-btn" bindtap="startQuestion">开始答题</button>
+  </view>
+</view>

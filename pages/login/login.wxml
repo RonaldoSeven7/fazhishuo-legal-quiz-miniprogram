@@ -1,0 +1,21 @@
+<view class="page login-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero login-hero">
+    <text class="eyebrow">账号登录</text>
+    <text class="hero-title">法廌说</text>
+    <text class="hero-subtitle">当前为本地 mock 登录，后续可替换为真实后端账号体系。</text>
+  </view>
+
+  <view class="form-card card">
+    <input class="input" placeholder="请输入手机号" type="number" maxlength="11" value="{{phone}}" bindinput="onPhone" />
+    <view class="code-row">
+      <input class="input code-input" placeholder="验证码" type="number" maxlength="6" value="{{code}}" bindinput="onCode" />
+      <button class="ghost-btn code-btn" bindtap="sendCode">获取验证码</button>
+    </view>
+    <button class="primary-btn login-btn" bindtap="doLogin">登录</button>
+    <button class="ghost-btn logout-btn" wx:if="{{!isGuest}}" bindtap="doLogout">退出登录</button>
+  </view>
+</view>

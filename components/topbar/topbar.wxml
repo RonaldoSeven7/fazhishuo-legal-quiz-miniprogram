@@ -1,0 +1,13 @@
+<view class="topbar">
+  <!-- 装饰元素 -->
+  <view class="decoration-left"></view>
+  <view class="decoration-right"></view>
+  
+  <view class="left" bindtap="goMe">
+    <view class="avatar"></view>
+    <text class="nickname">{{nickname}}</text>
+  </view>
+  <view class="right" bindtap="goMe">
+    <text class="score">积分 {{score}} | Lv.{{level}}</text>
+  </view>
+</view>

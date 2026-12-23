@@ -1,0 +1,30 @@
+<view class="page setting-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero setting-hero">
+    <text class="eyebrow">系统设置</text>
+    <text class="hero-title">学习体验</text>
+    <text class="hero-subtitle">保留轻量设置，不引入额外依赖。</text>
+  </view>
+
+  <view class="section">
+    <view class="setting-card card">
+      <view class="setting-item" bindtap="toggleSetting" data-key="sound">
+        <view>
+          <text class="setting-title">声音提示</text>
+          <text class="setting-desc">答题和积分反馈时使用提示音。</text>
+        </view>
+        <switch checked="{{setting.sound}}" />
+      </view>
+      <view class="setting-item" bindtap="toggleSetting" data-key="vibration">
+        <view>
+          <text class="setting-title">震动反馈</text>
+          <text class="setting-desc">关键操作时给出触感反馈。</text>
+        </view>
+        <switch checked="{{setting.vibration}}" />
+      </view>
+    </view>
+  </view>
+</view>

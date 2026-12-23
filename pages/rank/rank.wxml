@@ -1,0 +1,38 @@
+<view class="page rank-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero rank-hero">
+    <text class="eyebrow">积分排行</text>
+    <text class="hero-title">学习榜单</text>
+    <text class="hero-subtitle">当前用户 {{nickname}} · {{score}} 积分 · Lv.{{level}}</text>
+  </view>
+
+  <view class="tabs card">
+    <view class="tab {{activeTab === 'total' ? 'active' : ''}}" bindtap="setTab" data-tab="total">总榜</view>
+    <view class="tab {{activeTab === 'week' ? 'active' : ''}}" bindtap="setTab" data-tab="week">周榜</view>
+    <view class="tab {{activeTab === 'month' ? 'active' : ''}}" bindtap="setTab" data-tab="month">月榜</view>
+  </view>
+
+  <view class="rank-list">
+    <block wx:for="{{rankData}}" wx:key="id">
+      <view class="rank-card card">
+        <text class="rank-pos {{index < 3 ? 'top' : ''}}">{{index + 1}}</text>
+        <view class="rank-avatar">{{item.initial}}</view>
+        <view class="rank-info">
+          <text class="rank-name">{{item.name}}</text>
+          <text class="rank-points">{{item.points}} 积分</text>
+        </view>
+      </view>
+    </block>
+    <view class="rank-card card current">
+      <text class="rank-pos">我</text>
+      <view class="rank-avatar">法</view>
+      <view class="rank-info">
+        <text class="rank-name">{{nickname}}</text>
+        <text class="rank-points">{{score}} 积分</text>
+      </view>
+    </view>
+  </view>
+</view>

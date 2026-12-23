@@ -1,0 +1,82 @@
+.section-page {
+  padding-bottom: 80rpx;
+}
+
+.top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.score-pill {
+  display: flex;
+  gap: 12rpx;
+  padding: 12rpx 18rpx;
+  border-radius: 999rpx;
+  color: #7c642d;
+  background: #fff3d6;
+  font-size: 23rpx;
+  font-weight: 700;
+}
+
+.section-hero {
+  min-height: 230rpx;
+}
+
+.chapter-card {
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+  margin-bottom: 18rpx;
+  padding: 26rpx;
+}
+
+.chapter-icon {
+  flex: 0 0 78rpx;
+  width: 78rpx;
+  height: 78rpx;
+  border-radius: 22rpx;
+  color: #f6dda2;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+  font-size: 30rpx;
+  font-weight: 800;
+  line-height: 78rpx;
+  text-align: center;
+}
+
+.chapter-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.chapter-title {
+  display: block;
+  color: #172033;
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.chapter-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 25rpx;
+  line-height: 1.5;
+}
+
+.chapter-arrow {
+  color: #7c642d;
+  font-size: 24rpx;
+  font-weight: 750;
+}
+

@@ -1,0 +1,35 @@
+<view class="page level-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero level-hero">
+    <text class="eyebrow">等级权益</text>
+    <text class="hero-title">积分成长体系</text>
+    <text class="hero-subtitle">每 100 积分提升一级，适合作为答辩展示中的激励机制。</text>
+  </view>
+
+  <view class="section">
+    <view class="level-card card">
+      <text class="level-badge">Lv.1</text>
+      <view class="level-body">
+        <text class="level-title">新手学员</text>
+        <text class="level-desc">访问全部题库，完成基础法律知识学习。</text>
+      </view>
+    </view>
+    <view class="level-card card">
+      <text class="level-badge">Lv.2</text>
+      <view class="level-body">
+        <text class="level-title">进阶学员</text>
+        <text class="level-desc">累计 100 积分，形成错题和收藏学习档案。</text>
+      </view>
+    </view>
+    <view class="level-card card">
+      <text class="level-badge">Lv.3</text>
+      <view class="level-body">
+        <text class="level-title">精英学员</text>
+        <text class="level-desc">累计 200 积分，学习报告数据更加完整。</text>
+      </view>
+    </view>
+  </view>
+</view>

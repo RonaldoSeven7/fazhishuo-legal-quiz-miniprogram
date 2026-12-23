@@ -1,0 +1,27 @@
+<view class="page log-page safe-bottom">
+  <view class="top-row">
+    <button class="back-btn" bindtap="goBack">返回</button>
+  </view>
+
+  <view class="hero log-hero">
+    <text class="eyebrow">行为日志</text>
+    <text class="hero-title">页面访问记录</text>
+    <text class="hero-subtitle">用于答辩时说明小程序保留了基础行为追踪能力。</text>
+  </view>
+
+  <view class="section">
+    <block wx:for="{{logs}}" wx:key="id">
+      <view class="log-card card">
+        <view class="log-icon">志</view>
+        <view class="log-info">
+          <text class="log-text">{{item.text}}</text>
+          <text class="log-time">{{item.time}}</text>
+        </view>
+      </view>
+    </block>
+    <view wx:if="{{!logs.length}}" class="card empty-state">
+      <text class="empty-icon">§</text>
+      <text>暂无行为日志</text>
+    </view>
+  </view>
+</view>

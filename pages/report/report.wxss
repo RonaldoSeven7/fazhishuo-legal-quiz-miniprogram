@@ -1,0 +1,140 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.report-hero {
+  min-height: 230rpx;
+}
+
+.loading-card {
+  margin-top: 24rpx;
+  padding: 22rpx;
+  color: #516070;
+  font-size: 25rpx;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18rpx;
+  margin-top: 24rpx;
+}
+
+.stat-card {
+  padding: 24rpx;
+}
+
+.stat-value {
+  display: block;
+  color: #172033;
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.stat-label {
+  display: block;
+  margin-top: 8rpx;
+  color: #667085;
+  font-size: 24rpx;
+}
+
+.trend-card {
+  padding: 26rpx;
+}
+
+.trend-row {
+  display: grid;
+  grid-template-columns: 76rpx 1fr 62rpx;
+  gap: 14rpx;
+  align-items: center;
+  margin-bottom: 18rpx;
+}
+
+.trend-row:last-child {
+  margin-bottom: 0;
+}
+
+.trend-date,
+.trend-score {
+  color: #667085;
+  font-size: 23rpx;
+}
+
+.trend-score {
+  text-align: right;
+}
+
+.trend-track {
+  overflow: hidden;
+  height: 16rpx;
+  border-radius: 999rpx;
+  background: #e7ebea;
+}
+
+.trend-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #174b4a, #c49a45);
+}
+
+.chart-fallback {
+  padding: 18rpx;
+  border-radius: 16rpx;
+  color: #7c642d;
+  background: #fff8ea;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.mastery-card {
+  margin-bottom: 18rpx;
+  padding: 24rpx;
+}
+
+.mastery-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mastery-title {
+  color: #172033;
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.mastery-rate {
+  color: #7c642d;
+  font-size: 26rpx;
+  font-weight: 800;
+}
+
+.mastery-bar {
+  overflow: hidden;
+  height: 14rpx;
+  margin-top: 18rpx;
+  border-radius: 999rpx;
+  background: #e7ebea;
+}
+
+.mastery-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #174b4a, #c49a45);
+}
+
+.mastery-desc {
+  display: block;
+  margin-top: 12rpx;
+  color: #667085;
+  font-size: 24rpx;
+}

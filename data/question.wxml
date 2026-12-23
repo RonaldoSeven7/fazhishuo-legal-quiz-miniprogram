@@ -1,0 +1,2 @@
+<!-- Legacy unused WXML placeholder. Active question UI lives in pages/question/question.wxml. -->
+<view class="legacy-question-placeholder"></view>

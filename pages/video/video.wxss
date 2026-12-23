@@ -1,0 +1,264 @@
+.video-page {
+  padding-bottom: 150rpx;
+}
+
+.video-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.score-pill {
+  display: flex;
+  gap: 12rpx;
+  align-items: center;
+  padding: 12rpx 18rpx;
+  border-radius: 999rpx;
+  color: #7c642d;
+  background: #fff3d6;
+  font-size: 23rpx;
+  font-weight: 700;
+}
+
+.player-card {
+  overflow: hidden;
+  padding: 0;
+  background: #0f172a;
+}
+
+.player,
+.video-placeholder {
+  width: 100%;
+  height: 420rpx;
+}
+
+.video-placeholder {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #10243f, #174b4a);
+}
+
+.video-placeholder image,
+.cover-fallback {
+  width: 100%;
+  height: 100%;
+}
+
+.cover-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.cover-fallback.blue {
+  background: linear-gradient(135deg, #173e5f, #406c8c);
+}
+
+.cover-fallback.green {
+  background: linear-gradient(135deg, #174b4a, #4f8073);
+}
+
+.cover-fallback.gold {
+  background: linear-gradient(135deg, #7c642d, #c49a45);
+}
+
+.placeholder-mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+  text-align: center;
+  color: #fff;
+  background: rgba(15, 23, 42, 0.48);
+}
+
+.placeholder-title {
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.placeholder-desc {
+  margin-top: 12rpx;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 24rpx;
+}
+
+.playable-url {
+  display: block;
+  max-width: 92%;
+  margin-top: 16rpx;
+  padding: 10rpx 14rpx;
+  border-radius: 12rpx;
+  color: rgba(255, 255, 255, 0.88);
+  background: rgba(15, 23, 42, 0.42);
+  font-size: 20rpx;
+  line-height: 1.35;
+  word-break: break-all;
+}
+
+.placeholder-actions {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 22rpx;
+}
+
+.small-btn {
+  min-height: 64rpx;
+  padding: 0 20rpx;
+  font-size: 23rpx;
+}
+
+.loading-card,
+.error-card,
+.course-detail {
+  margin-top: 22rpx;
+  padding: 28rpx;
+}
+
+.error-title {
+  display: block;
+  margin-bottom: 12rpx;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.error-reason {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.error-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14rpx;
+  margin-top: 22rpx;
+}
+
+.error-action {
+  width: 100%;
+}
+
+.detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18rpx;
+}
+
+.course-category {
+  display: inline-flex;
+  padding: 6rpx 14rpx;
+  border-radius: 999rpx;
+  color: #174b4a;
+  background: #edf4f1;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.course-title {
+  display: block;
+  margin-top: 14rpx;
+  color: #172033;
+  font-size: 38rpx;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.course-status {
+  flex: 0 0 auto;
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+  color: #7c642d;
+  background: #fff3d6;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.course-desc {
+  display: block;
+  margin-top: 18rpx;
+  color: #516070;
+  font-size: 27rpx;
+  line-height: 1.65;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 20rpx;
+}
+
+.meta-row text {
+  padding: 8rpx 14rpx;
+  border-radius: 999rpx;
+  color: #667085;
+  background: #f3f6f5;
+  font-size: 22rpx;
+}
+
+.points-block,
+.advice-block {
+  margin-top: 28rpx;
+}
+
+.block-title {
+  display: block;
+  margin-bottom: 14rpx;
+  color: #172033;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.point-tag {
+  display: inline-flex;
+  margin: 0 12rpx 12rpx 0;
+  padding: 10rpx 16rpx;
+  border-radius: 999rpx;
+  color: #173e5f;
+  background: #edf4f1;
+  font-size: 24rpx;
+}
+
+.advice-text {
+  display: block;
+  color: #667085;
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.bottom-actions {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 14rpx;
+  padding: 18rpx 28rpx calc(18rpx + env(safe-area-inset-bottom));
+  background: rgba(248, 246, 239, 0.96);
+  box-shadow: 0 -14rpx 34rpx rgba(16, 36, 63, 0.08);
+}
+

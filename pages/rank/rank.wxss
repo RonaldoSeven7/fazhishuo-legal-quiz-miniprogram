@@ -1,0 +1,99 @@
+.top-row {
+  margin-bottom: 20rpx;
+}
+
+.back-btn {
+  height: 64rpx;
+  padding: 0 24rpx;
+  color: #173e5f;
+  background: #fff;
+  font-size: 25rpx;
+  font-weight: 700;
+}
+
+.rank-hero {
+  min-height: 230rpx;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10rpx;
+  margin-top: 24rpx;
+  padding: 10rpx;
+}
+
+.tab {
+  padding: 18rpx 0;
+  border-radius: 16rpx;
+  color: #667085;
+  text-align: center;
+  font-size: 25rpx;
+  font-weight: 750;
+}
+
+.tab.active {
+  color: #fff;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+}
+
+.rank-list {
+  margin-top: 22rpx;
+}
+
+.rank-card {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  margin-bottom: 16rpx;
+  padding: 22rpx;
+}
+
+.rank-card.current {
+  border-color: rgba(196, 154, 69, 0.35);
+  background: #fff8ea;
+}
+
+.rank-pos {
+  width: 46rpx;
+  color: #667085;
+  font-size: 28rpx;
+  font-weight: 800;
+  text-align: center;
+}
+
+.rank-pos.top {
+  color: #c49a45;
+}
+
+.rank-avatar {
+  width: 70rpx;
+  height: 70rpx;
+  border-radius: 50%;
+  color: #f6dda2;
+  background: linear-gradient(135deg, #173e5f, #174b4a);
+  font-size: 28rpx;
+  font-weight: 800;
+  line-height: 70rpx;
+  text-align: center;
+}
+
+.rank-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.rank-name {
+  display: block;
+  color: #172033;
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.rank-points {
+  display: block;
+  margin-top: 6rpx;
+  color: #667085;
+  font-size: 24rpx;
+}
+

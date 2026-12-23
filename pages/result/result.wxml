@@ -1,0 +1,53 @@
+<view class="page result-page safe-bottom">
+  <view class="hero result-hero">
+    <text class="eyebrow">{{category}}</text>
+    <text class="hero-title">练习结果</text>
+    <text class="hero-subtitle">正确率 {{rate}}%，已按答对题实时记录积分。</text>
+  </view>
+
+  <view class="summary-grid">
+    <view class="summary-card card">
+      <text class="label">总题数</text>
+      <text class="value">{{total}}</text>
+    </view>
+    <view class="summary-card card">
+      <text class="label">答对</text>
+      <text class="value">{{correct}}</text>
+    </view>
+    <view class="summary-card card">
+      <text class="label">错题</text>
+      <text class="value">{{wrong}}</text>
+    </view>
+    <view class="summary-card card">
+      <text class="label">可得积分</text>
+      <text class="value">{{points}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">错题解析</text>
+      <text class="section-more">{{wrongRows.length}} 道</text>
+    </view>
+
+    <block wx:for="{{wrongRows}}" wx:key="key">
+      <view class="wrong-card card">
+        <text class="wrong-stem">{{item.stem}}</text>
+        <text class="wrong-line">你的答案：{{item.selectedText}}</text>
+        <text class="wrong-line right">正确答案：{{item.correctText}}</text>
+        <text class="wrong-analysis">{{item.analysis}}</text>
+      </view>
+    </block>
+
+    <view wx:if="{{!wrongRows.length}}" class="card empty-state">
+      <text class="empty-icon">✓</text>
+      <text>本次没有错题，继续保持。</text>
+    </view>
+  </view>
+
+  <view class="result-actions">
+    <button class="ghost-btn" bindtap="reviewWrong">错题回顾</button>
+    <button class="ghost-btn" bindtap="retry">重新练习</button>
+    <button class="primary-btn" bindtap="backHome">返回首页</button>
+  </view>
+</view>
