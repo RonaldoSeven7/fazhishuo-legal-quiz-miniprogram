@@ -39,7 +39,7 @@ static/videos/
 当前项目路径下就是：
 
 ```text
-D:\桌面文件\123456\123456\static\videos\
+<PROJECT_ROOT>\static\videos\
 ```
 
 推荐文件名：
@@ -75,7 +75,7 @@ http://127.0.0.1:8899/videos/
 如果不使用 bat，也可以在 Windows 命令行运行：
 
 ```bat
-cd /d D:\桌面文件\123456\123456\static
+cd /d <PROJECT_ROOT>\static
 python -m http.server 8899
 ```
 
